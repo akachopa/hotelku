@@ -1,0 +1,18 @@
+export const IDS = {
+  tenant: "11111111-1111-7111-8111-111111111111",
+  company: "22222222-2222-7222-8222-222222222222",
+  user: "33333333-3333-7333-8333-333333333333",
+  settings: "44444444-4444-7444-8444-444444444444",
+  fiscalYear: "55555555-5555-7555-8555-555555555555",
+  bankBca: "66666666-6666-7666-8666-666666666661",
+  bankMandiri: "66666666-6666-7666-8666-666666666662",
+  projectX: "77777777-7777-7777-8777-777777777771",
+  deptOps: "88888888-8888-7888-8888-888888888881",
+  costCenter: "99999999-9999-7999-8999-999999999991",
+  partyAbc: "aaaaaaa1-aaaa-7aaa-8aaa-aaaaaaaaaaa1",
+  partyPln: "aaaaaaa1-aaaa-7aaa-8aaa-aaaaaaaaaaa2",
+  partyMeta: "aaaaaaa1-aaaa-7aaa-8aaa-aaaaaaaaaaa3",
+  scenarioB: "bbbbbbb1-bbbb-7bbb-8bbb-bbbbbbbbbbb1",
+  scenarioC: "bbbbbbb1-bbbb-7bbb-8bbb-bbbbbbbbbbb2",
+  txDev: "ccccccc1-cccc-7ccc-8ccc-ccccccccccc5",
+} as const;

@@ -1,0 +1,27 @@
+{
+  "name": "neraca",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Accounting Intelligence Platform — otomatisasi akuntansi dari data keuangan mentah",
+  "packageManager": "pnpm@10.33.3",
+  "scripts": {
+    "dev": "pnpm --filter @neraca/web dev",
+    "dev:worker": "pnpm --filter @neraca/worker dev",
+    "build": "pnpm -r --if-present build",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "db:generate": "pnpm --filter @neraca/database generate",
+    "db:migrate": "pnpm --filter @neraca/database migrate",
+    "db:seed": "pnpm --filter @neraca/database seed",
+    "format": "prettier --write ."
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "msgpackr-extract", "unrs-resolver"]
+  },
+  "devDependencies": {
+    "@types/node": "^22.17.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2"
+  }
+}
